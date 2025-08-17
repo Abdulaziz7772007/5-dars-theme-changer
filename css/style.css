@@ -1,0 +1,71 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+.Lamborghini {
+	background-image: url(https://static.vecteezy.com/system/resources/thumbnails/053/733/179/small_2x/every-detail-of-a-sleek-modern-car-captured-in-close-up-photo.jpg);
+	color: #26fa00;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	transition: all 3s;
+}
+.Porsche {
+	background-image: url(https://wallpapers.com/images/hd/porsche-1920-x-1080-background-es2qft034fz8s58x.jpg);
+	margin-top: 100px;
+	color: #fc0000;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	transition: ease 3s;
+}
+.BMW {
+	background-image: url(https://i.redd.it/kzsepe2xvp021.jpg);
+	margin-top: 75px;
+	color: #42b63c;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	transition: ease 3s;
+}
+.Mersades {
+	background-image: url(https://c4.wallpaperflare.com/wallpaper/513/611/826/winter-road-autumn-summer-wallpaper-thumb.jpg);
+	margin-top: 50px;
+	color: #fc0000;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	transition: ease 3s;
+}
+.Audi {
+	background-image: url(https://i.ytimg.com/vi/VRnY8AMJ5lM/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLCKHmEPAuWDYxAwlZTZYq-ce10J4g);
+	margin-top: 25px;
+	color: #fc0000;
+	background-size: cover;
+	background-position: center;
+	background-attachment: fixed;
+	transition: ease 3s;
+}
+.container {
+	width: 100%;
+	gap: 10px;
+	padding: 10px;
+	max-width: 700px;
+	margin: auto;
+}
+
+/* ...existing code... */
+button {
+	padding: 10px 20px;
+	margin: 5px;
+	border: none;
+	border-radius: 6px;
+	background: #1790ed;
+	color: #fff;
+	font-size: 16px;
+	cursor: pointer;
+	transition: ease 0.3s, color 0.3s;
+}
+button:hover {
+	background: #053151;
+}
